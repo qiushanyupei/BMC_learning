@@ -1,3 +1,3 @@
-ipmcset 通常是服务器 BMC/IPMC 管理系统提供的命令行管理工具。它不是 Linux 标准命令，而是设备厂商提供的管理工具。可以把它理解为：通过命令行配置和管理 BMC/IPMC 的功能。
+ipmcset 通常是服务器 BMC/IPMC（Intelligent Platform Management Controller，智能平台管理控制器。） 管理系统提供的命令行管理工具。它不是 Linux 标准命令，而是设备厂商提供的管理工具。可以把它理解为：通过命令行配置和管理 BMC/IPMC 的功能。
 ipmcset -t certificate -d import -v /tmp/cert.p12 1 123456
 -t指定操作对象
